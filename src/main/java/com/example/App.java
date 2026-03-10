@@ -2,11 +2,33 @@ package com.example;
 
 public class App {
 
-    public static void main(String[] args) {
-        System.out.println("Hello, Maven Project using Git!");
-    }
-
+    // Addition
     public int add(int a, int b) {
         return a + b;
+    }
+
+    // Subtraction
+    public int subtract(int a, int b) {
+        return a - b;
+    }
+
+    // Multiplication
+    public int multiply(int a, int b) {
+        return a * b;
+    }
+
+    // Division
+    public int divide(int a, int b) {
+        return a / b;
+    }
+
+    public static void main(String[] args) {
+
+        App calc = new App();
+
+        System.out.println("Addition: " + calc.add(10,5));
+        System.out.println("Subtraction: " + calc.subtract(10,5));
+        System.out.println("Multiplication: " + calc.multiply(10,5));
+        System.out.println("Division: " + calc.divide(10,5));
     }
 }
